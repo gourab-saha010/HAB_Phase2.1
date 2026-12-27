@@ -85,15 +85,14 @@ The input file is available on request from Gourab Saha (gourab.saha@water.ca.go
 
 `Data_25samples_with_flow_and_velocity_Summar_Fall_subset2_2_1_update.csv`
 
-It has 1,006 observations from 35 stations and 40 columns:
+It has 1,006 observations from 35 stations and 39 columns:
 
 | Columns | Description |
 |---|---|
 | `Source`, `Station`, `Station_1`, `Latitude`, `Longitude`, `Date`, `concat` | Data source, station and sampling date |
 | `Temperature`, `Conductivity`, `DissolvedOxygen`, `pH`, `TurbidityFNU` | Field water quality |
 | `DissAmmonia`, `DissNitrateNitrite`, `DissOrthophos`, `TotPhos` | Nutrients |
-| `MVI` | Microcystis Visual Index score |
-| `Visual_Index` | Target class: 1 = Absent (475), 2 = Low (511), 3 = High (20) |
+| `Visual_Index` | Target class, grouped from the 1–5 MVI score: 1 = Absent (MVI 1; 475 rows), 2 = Low (MVI 2–3; 511 rows), 3 = High (MVI 4–5; 20 rows) |
 | `Instant_flow`, `Instant_velocity` | Flow (cms) and velocity (m/s) for the sampling event, simulated with DSM2 |
 | `<period>_avg_flow`, `<period>_avg_velocity` | Average flow and velocity |
 | `<period>_avg_abs_flow`, `<period>_avg_abs_velocity` | Average of absolute flow and velocity |
